@@ -1,0 +1,18 @@
+{
+  "name": "nuaav-offline-coding-exercise",
+  "version": "1.0.0",
+  "description": "playwright test automation project - nuaav coding exercise",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "Alejandro Cueca",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}
